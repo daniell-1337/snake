@@ -15,3 +15,7 @@ ncurses library
 ~ make
 ~ ./snakeaskjdbkasbdakskdasksjdn
 ```
+anjsdasd
+
+aanasakldnlaknlsds
+kamskldkass
