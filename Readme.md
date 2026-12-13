@@ -13,5 +13,5 @@ ncurses library
 ~ git clone https://github.com/mjklmg/snake
 ~ cd snake
 ~ make
-~ ./snake
+~ ./snakeaskjdbkasbdakskdasksjdn
 ```
